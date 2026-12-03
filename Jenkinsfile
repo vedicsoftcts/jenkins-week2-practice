@@ -1,0 +1,23 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('1. Checkout') {
+            steps {
+                echo "Code checked out automatically from GitHub!"
+            }
+        }
+
+        stage('2. Run Unit Tests') {
+            steps {
+                sh 'pytest --junitxml=test-results.xml'
+            }
+            post {
+                always {
+                    // Publishes visual pass/fail test graphs in the Jenkins UI
+                    junit 'test-results.xml'
+                }
+            }
+        }
+    }
+}
