@@ -1,3 +1,4 @@
+print("jenkins-week2-practice")
 def add(a, b):
     return a + b
 
