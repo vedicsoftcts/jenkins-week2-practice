@@ -8,6 +8,7 @@ pipeline {
         stage('1. Checkout') {
             steps {
                 echo "Code checked out automatically from GitHub!"
+                echo "Python Testing"
             }
         }
 
