@@ -9,6 +9,7 @@ pipeline {
     stages {
         stage('1. Run Unit Tests') {
             steps {
+                echo "Run Unit Tests"
                 sh 'pytest --junitxml=test-results.xml'
             }
             post {
