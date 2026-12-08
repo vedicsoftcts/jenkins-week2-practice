@@ -13,3 +13,5 @@ def test_divide_by_zero():
         divide(10, 0)
 def test_multi():
     assert multi(3, 5) == 15
+def test_sub():
+    assert sub(12, 5) == 7
