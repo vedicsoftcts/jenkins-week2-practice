@@ -1,5 +1,5 @@
 import pytest
-from app import add, divide, multi
+from app import add, divide, multi, sub
 
 def test_add():
     assert add(2, 3) == 5
